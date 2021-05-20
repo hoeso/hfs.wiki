@@ -1,5 +1,3 @@
-# Creating a pure Entity
-
 ## Explanation 
 
 - The Cloud Business Suite is all about entities and their relations to each other. As our first project we will be creating a system a country could use to organize the testing and vaccination process for the new Coronavirus.
