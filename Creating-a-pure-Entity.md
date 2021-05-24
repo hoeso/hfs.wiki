@@ -16,9 +16,9 @@ CREATE TABLE `District` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8; 
 ```
 
-## Step 2: Add a navigation item in the sidebar using naviStation.html:
+## Step 2: Add a navigation item in the sidebar using naviElements.html:
 ```
-nano ~/public_html/naviStation.html
+nano ~/public_html/naviElements.html
 
 ```
 Insert the following lines
