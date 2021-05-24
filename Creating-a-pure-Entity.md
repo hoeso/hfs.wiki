@@ -7,12 +7,12 @@
 ```
 mariadb -uroot -p
 USE sarscov2t;
-CREATE TABLE `Station` (
+CREATE TABLE `District` (
   `ID` int(11) NOT NULL AUTO_INCREMENT,
   `Station` varchar(255) DEFAULT NULL,
   `TLD` enum('ar') NOT NULL DEFAULT 'ar',
   PRIMARY KEY (`ID`),
-  UNIQUE KEY `IDX` (`Station`)
+  UNIQUE KEY `IDX` (`District`)
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8; 
 ```
 
@@ -25,7 +25,7 @@ Insert the following lines
 ```
 <ul>
 <li>
-<a href="<?php echo $candyURL['Station']?>">Station</a>
+<a href="<?php echo $candyURL['District']?>">District</a>
 </li>
 </ul>
 ```
@@ -36,12 +36,12 @@ nano ~/public_html/continueHere.prj
 ```
 Insert the following line under`_eCandy = array(`:
 ```
-"Station"=>"0",
+"District"=>"0",
 
 ```
 And insert the following line under `$candyURL = array(`:
 ```
-"Station"=>"mn.php?mn=pe&a=Station&u=Test-Location",
+"District"=>"mn.php?mn=pe&a=District&u=Test-District",
 ```
 
 ## Step 4: Since we created the table using an "enum" field, we need to declare it in our select.prj as well:
@@ -52,7 +52,7 @@ nano ~/public_html/select.prj
 ```
 Insert the following lines under `$enumListe=array (`:
 ```
- "Station"=>"ar",// tld
+ "District"=>"ar",// tld
 ```
 
 We should now be able to see the newly created entity and menu item in our browser at [http://localhost/~hfs/](http://localhost/~hfs/)
