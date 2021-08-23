@@ -69,13 +69,13 @@ Now we will execute the file in db/createUser.sql which will automatically creat
 ```
 mariadb -uroot -p mysql < db/createUser.sql
 ```
-To access the database "office" as the database user "hfs", we will create a system user called "hfs":
+To access the database "sarscov2t" as the database user "hfs", we will create a system user called "hfs":
 ```
 su -
 adduser hfs
 su hfs
 ```
-Now the system user "hfs" can log in to the database "office":
+Now the system user "hfs" can log in to the database "sarscov2t":
 
 ```
 mariadb sarscov2t
