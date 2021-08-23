@@ -60,9 +60,9 @@ This has the effect that all users will be able to log in to the MariaDB as root
 ```
 mariadb -u root -p
 ```
-Here we create a database, in this case we are naming it "office":
+Here we create a database, in this case we are naming it "sarscov2t":
 ```
-MariaDB [(none)]> CREATE DATABASE office;
+MariaDB [(none)]> CREATE DATABASE sarscov2t;
 MariaDB [(none)]> quit;
 ```
 Now we will execute the file in db/createUser.sql which will automatically create the database user "hfs" and grant all necessary privileges:
@@ -78,7 +78,7 @@ su hfs
 Now the system user "hfs" can log in to the database "office":
 
 ```
-mariadb office
+mariadb sarscov2t
 ```
 
 
