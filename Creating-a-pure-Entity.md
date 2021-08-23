@@ -5,6 +5,10 @@
 
 ## Step 1: Create a table in the database for the entity:
 ```
+mariadb -uroot -p mysql < /home/hfs/public_html/db/mariadb.sql
+mariadb -uroot -p mysql < /home/hfs/public_html/db/createUser.sql
+mariadb -uroot -p sarscov2t < /home/hfs/public_html/db/hfs-2.sql
+
 mariadb -uroot -p
 USE sarscov2t;
 CREATE TABLE `District` (
