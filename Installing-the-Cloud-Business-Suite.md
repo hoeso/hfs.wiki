@@ -15,7 +15,7 @@
 ## Windows:
 - [Download and install XAMPP](https://www.apachefriends.org/download.html)
 - Start Apache and MySQL through the XAMPP control panel 
-- Download the [ZIP file](https://github.com/hoeso/hoeso/archive/master.zip) from GitHub and extract it into the `htdocs` folder of your XAMPP installation
+- Download the [ZIP file](https://github.com/hoeso/hfs/archive/master.zip) from GitHub and extract it into the `htdocs` folder of your XAMPP installation
 - Open your webbrowser and go to http://localhost/hoeso-master/
 
 ## Using UserDirectory on Linux (recommended)
@@ -26,7 +26,7 @@ You can then clone the GitHub repository into the Document root of that user:
 ```
 cd ~
 mkdir ~/public_html
-git clone https://github.com/hoeso/hoeso.git public_html
+git clone https://github.com/hoeso/hfs.git public_html
 ```
 
 This way you can simply create a new user whenever you start a new project and have everything neatly separated.
