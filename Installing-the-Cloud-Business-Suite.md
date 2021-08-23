@@ -81,4 +81,21 @@ Now the system user "hfs" can log in to the database "sarscov2t":
 mariadb sarscov2t
 ```
 
+You can then add the required database configuration in /etc/apache2/conf-available/hfs.conf which in our case should look something like this:
 
+```
+etEnv hfsHost "localhost"
+SetEnv hfsDB "sarscov2t"
+SetEnv hfsDBuser "hfs"
+SetEnv hfsDBpw ""
+```
+
+We will then enable to configuration and reload the webserver:
+
+```
+a2enconf hfs
+systemctl reload apache2
+```
+
+
+That's it. You can now access the Cloud Business Suite through your browser. At this point it won't show you much, as it is still a blank slate. You can now continue with [creating your first entity](https://github.com/hoeso/hfs/wiki/Creating-a-pure-Entity).
